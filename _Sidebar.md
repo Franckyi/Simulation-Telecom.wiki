@@ -1,2 +1,2 @@
 ### Ressources
-* [Comment installer git ?]()
+* [Comment utiliser git ?]()
