@@ -1,1 +1,5 @@
-* Création du dépot git
+### Jeudi 21/09
+* Premier rendez-vous
+
+### Vendredi 22/09
+* Création du dépôt git
