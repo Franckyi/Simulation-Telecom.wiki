@@ -1,6 +1,7 @@
 Les comptes-rendus sont mis à jour chaque semaine. Vous pouvez ainsi visualiser l'avancement du projet.
 
-* ### [S45 (06/11 > 12/11)](CR-S45)  
+* ### [S46 (13/11 > 19/11)](CR-S46)  
+* [S45 (06/11 > 12/11)](CR-S45)  
 * [S44 (30/10 > 05/11)](CR-S44)  
 * [S43 (23/10 > 29/10)](CR-S43)  
 * [S42 (16/10 > 22/10)](CR-S42)  
