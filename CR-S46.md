@@ -1,0 +1,1 @@
+Merci pour vos retours. Nous avons pris connaissance de ce qui allait et de ce qui n'allait pas, et nous allons revoir notre diagramme de classes afin de se répartir les tâches le plus rapidement possible.
