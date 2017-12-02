@@ -1,0 +1,3 @@
+Il n'y a pas eu beaucoup d'avancements. J'avais juste commencé à écrire ce programme, qui permet de voir un signal échantillonné codé NRZ et modulé ASK-2. J'aimerais savoir ce que vous en pensez, afin qu'on puisse généraliser ce programme pour tous types de codage / modulation. Il restera après à voir comment tracer le spectre et comment ajouter les modifications liées au canal (bruit, filtre passe-bas).
+
+![Signal échantillonné codé NRZ et modulé ASK-2](https://cdn.discordapp.com/attachments/359031682042429442/386458330022936577/unknown.png)
