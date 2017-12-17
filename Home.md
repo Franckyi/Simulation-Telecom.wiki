@@ -1,6 +1,7 @@
 Les comptes-rendus sont mis à jour chaque semaine. Vous pouvez ainsi visualiser l'avancement du projet.
 
-* ### [S48 (27/11 > 03/12) & S49 (04/12 > 10/12)](CR-S48-S49)  
+* ### [S50 (11/12 > 17/12)](CR-S50)  
+* [S48 (27/11 > 03/12) & S49 (04/12 > 10/12)](CR-S48-S49)  
 * [S47 (20/11 > 26/11)](CR-S47)  
 * [S46 (13/11 > 19/11)](CR-S46)  
 * [S45 (06/11 > 12/11)](CR-S45)  
