@@ -1,8 +1,7 @@
 Les comptes-rendus sont mis à jour chaque semaine. Vous pouvez ainsi visualiser l'avancement du projet.
 
-# Le compte rendu des semaines S51, S52 et S1 arrivera à la rentrée scolaire.
-
-* ### [S50 (11/12 > 17/12)](CR-S50)  
+* ### [S51 (18/12 > 24/12) & Noël (25/12 > 07/01)](CR-S51-NOEL) 
+* [S50 (11/12 > 17/12)](CR-S50)  
 * [S48 (27/11 > 03/12) & S49 (04/12 > 10/12)](CR-S48-S49)  
 * [S47 (20/11 > 26/11)](CR-S47)  
 * [S46 (13/11 > 19/11)](CR-S46)  
